@@ -1,0 +1,3 @@
+The script started as a single process that analyzed a large dataset.  
+After a few optimizations, the developer decided to test multiprocessing to utilize all CPU cores efficiently.  
+It wasn’t obvious at first, but the difference became noticeable only when running with bigger input sizes.

@@ -1,0 +1,3 @@
+This report summarizes the comparison between synchronous and asynchronous strategies.  
+While no code examples are shown here, it's worth noting that both threading and multiprocessing can improve speed when used correctly.  
+However, debugging such concurrent applications can be challenging even for experienced developers.

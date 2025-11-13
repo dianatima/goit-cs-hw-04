@@ -1,0 +1,3 @@
+When designing systems that must handle parallel work, one can choose between threading and multiprocessing models.  
+Threading allows lightweight sharing of memory, while multiprocessing isolates state across processes.  
+Choosing the right tool depends on whether your task is I/O or CPU bound.

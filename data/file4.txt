@@ -1,0 +1,3 @@
+During performance testing, we noticed that each process spawned by the operating system consumed additional memory.  
+It wasn’t significant for small workloads, but in heavy computations the multiprocessing approach required fine tuning.  
+Proper synchronization was also critical to prevent data corruption.

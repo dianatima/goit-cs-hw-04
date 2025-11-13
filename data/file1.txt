@@ -1,0 +1,4 @@
+In modern Python programming, managing performance can be tricky.  
+Many developers first encounter issues when trying to optimize loops or handle multiple requests simultaneously.  
+Only after several experiments they realize that threading might be the simplest way to achieve concurrency for I/O-bound tasks.  
+Still, it's important to handle shared data carefully.
